@@ -11,7 +11,7 @@ You initiate it through LibStub, like so:
 `local LibProcessable = LibStub("LibProcessable")`
 
 The following API methods are available:
-* IsMillable
-* IsProspectable
-* IsDisenchantable
-* IsOpenable
+* [IsMillable](https://github.com/p3lim-wow/LibProcessable/wiki/API-IsMillable)
+* [IsProspectable](https://github.com/p3lim-wow/LibProcessable/wiki/API-IsProspectable)
+* [IsDisenchantable](https://github.com/p3lim-wow/LibProcessable/wiki/API-IsDisenchantable)
+* [IsOpenable](https://github.com/p3lim-wow/LibProcessable/wiki/API-IsOpenable)
