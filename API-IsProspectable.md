@@ -1,8 +1,10 @@
 # IsProspectable
-`isProspectable = LibProcessable:IsProspectable(itemID)`
+`isProspectable, skillRequired, skillLevel = LibProcessable:IsProspectable(itemID)`
 
 ### Arguments
 1. `itemID` - number: the item ID of the ore to query.
 
 ### Returns
 1. `isProspectable` - bool: _true_ if prospectable, _false_ if not.
+2. `skillRequired` - number: Inscription skill level required to mill the item
+3. `skillLevel` - number: player's current skill in Inscription
