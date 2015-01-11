@@ -1,11 +1,14 @@
 # IsDisenchantable
-`isDisenchantable = LibProcessable:IsDisenchantable(itemID)`
+`isDisenchantable, skillRequired, skillLevel = LibProcessable:IsDisenchantable(itemID[, ignoreGarrison])`
 
 ### Arguments
 1. `itemID` - number: the ID of the item to query.
+2. `ignoreGarrison` - bool: `true` to ignore the [enchanter's study garrison buildings](http://www.wowhead.com/guide=2710/guide-to-the-garrison-enchanters-study)
 
 ### Returns
 1. `isDisenchantable` - bool: _true_ if disenchantable, _false_ if not.
+2. `skillRequired` - number: Inscription skill level required to mill the item
+3. `skillLevel` - number: player's current skill in Inscription
 
 ## Note
 
