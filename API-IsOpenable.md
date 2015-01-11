@@ -3,6 +3,7 @@
 
 ### Arguments
 1. `itemID` - number: the item ID of the lockbox/junkbox to query.
+2. `ignoreSkeletonKeys` - bool: _true_ to ignore checking for skeleton keys.
 
 ### Returns
 1. `isOpenable` - bool: _true_ if openable, _false_ if not.
