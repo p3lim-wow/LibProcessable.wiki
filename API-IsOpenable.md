@@ -7,8 +7,8 @@
 
 ### Returns
 1. `isOpenable` - bool: _true_ if openable, _false_ if not.
-2. `skillRequired` - number: Inscription skill level required to mill the item.
-3. `skillLevel` - number: player's current skill in Inscription.
+2. `skillRequired` - number: Lock picking skill level required to open the item.
+3. `skillLevel` - number: player's current skill in Lock picking.
 4. `skeletonKeyItemID` - number: itemID for a skeleton key in the inventory that suits for opening queried lockbox, should the player be a blacksmith.
 
 ## Note:
