@@ -6,5 +6,5 @@
 
 ### Returns
 1. `isProspectable` - bool: _true_ if prospectable, _false_ if not.
-2. `skillRequired` - number: Inscription skill level required to mill the item.
-3. `skillLevel` - number: player's current skill in Inscription.
+2. `skillRequired` - number: Jewelcrafting skill level required to prospect the item.
+3. `skillLevel` - number: player's current skill in Jewelcrafting.
