@@ -7,8 +7,8 @@
 
 ### Returns
 1. `isDisenchantable` - bool: _true_ if disenchantable, _false_ if not.
-2. `skillRequired` - number: Inscription skill level required to mill the item.
-3. `skillLevel` - number: player's current skill in Inscription.
+2. `skillRequired` - number: Enchanting skill level required to disenchant the item.
+3. `skillLevel` - number: player's current skill in Enchanting.
 
 ## Note
 
