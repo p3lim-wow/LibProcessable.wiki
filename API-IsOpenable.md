@@ -11,5 +11,5 @@
 3. `skillLevel` - number: player's current skill in Lock picking or Blacksmithing.
 4. `skeletonKeyItemID` - number: itemID for a skeleton key in the inventory that suits for opening queried lockbox, should the player be a blacksmith.
 
-## Note:
+## Note
 This will query first to see if the player is a Rogue, if not, see if the player is a blacksmith and have suitable skeleton keys already made.
