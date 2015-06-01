@@ -12,4 +12,4 @@
 4. `skeletonKeyItemID` - number: itemID for a skeleton key in the inventory that suits for opening queried lockbox, should the player be a blacksmith.
 
 ## Note:
-This will query first to see if the player is a Rogue, if not, see if he is a blacksmith and have suitable skeleton keys already made.
+This will query first to see if the player is a Rogue, if not, see if the player is a blacksmith and have suitable skeleton keys already made.
