@@ -7,8 +7,8 @@
 
 ### Returns
 1. `isOpenable` - bool: _true_ if openable, _false_ if not.
-2. `skillRequired` - number: Lock picking skill level required to open the item.
-3. `skillLevel` - number: player's current skill in Lock picking.
+2. `skillRequired` - number: Lock picking or Blacksmithing skill level required to open the item.
+3. `skillLevel` - number: player's current skill in Lock picking or Blacksmithing.
 4. `skeletonKeyItemID` - number: itemID for a skeleton key in the inventory that suits for opening queried lockbox, should the player be a blacksmith.
 
 ## Note:
