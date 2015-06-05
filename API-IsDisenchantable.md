@@ -1,9 +1,10 @@
 # IsDisenchantable
-`isDisenchantable, skillRequired, skillLevel = LibProcessable:IsDisenchantable(itemID[, ignoreGarrison])`
+`isDisenchantable, skillRequired, skillLevel = LibProcessable:IsDisenchantable(itemID[, ignoreGarrison[, ignoreGarrisonBuildingRequirement])`
 
 ### Arguments
 1. `itemID` - number: the ID of the item to query.
 2. `ignoreGarrison` - bool: _true_ to ignore the [enchanter's study garrison buildings](http://www.wowhead.com/guide=2710/guide-to-the-garrison-enchanters-study).
+3. `ignoreGarrisonBuildingRequirement` - bool: _true_ to ignore the [enchanter's study garrison building](http://www.wowhead.com/guide=2710/guide-to-the-garrison-enchanters-study) requirement.
 
 ### Returns
 1. `isDisenchantable` - bool: _true_ if disenchantable, _false_ if not.
