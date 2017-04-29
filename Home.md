@@ -15,3 +15,4 @@ The following API methods are available:
 * [IsProspectable](https://github.com/p3lim-wow/LibProcessable/wiki/API-IsProspectable)
 * [IsDisenchantable](https://github.com/p3lim-wow/LibProcessable/wiki/API-IsDisenchantable)
 * [IsOpenable](https://github.com/p3lim-wow/LibProcessable/wiki/API-IsOpenable)
+* [IsOpenableProfession](https://github.com/p3lim-wow/LibProcessable/wiki/API-IsOpenableProfession)
