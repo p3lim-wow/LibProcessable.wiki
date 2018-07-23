@@ -55,7 +55,7 @@ Returns `true`/`false` wether the player has the given profession.
 Returns the current and maximum skill for a category in a profession, as well the localized category's name.
 
 * `professionID`: a profession's ID (see [LibProcessable.professions](LibProcessable#libprocessableprofessions))
-* `categoryID`: a profession's category ID (see [LibProcessable:GetProfessionCategories(_professionID[, tableToUse]_)](LibProcessable#libprocessablegetprofessioncategoriesprofessionidtabletouse))
+* `categoryID`: a profession's category ID (see [LibProcessable:GetProfessionCategories()](LibProcessable#libprocessablegetprofessioncategoriesprofessionid-tabletouse))
 
 ***
 
@@ -91,7 +91,7 @@ Table of all ores that can be prospected by a jewelcrafter.
 
 **NB:** Some items have specific profession skill requirements, thus the item's value is a table.
 
-See [LibProcessable:IsProspectable(_item)](LibProcessable#libprocessableisprospectableitem).
+See [LibProcessable:IsProspectable()](LibProcessable#libprocessableisprospectableitem).
 
 ***
 
@@ -99,7 +99,7 @@ See [LibProcessable:IsProspectable(_item)](LibProcessable#libprocessableisprospe
 
 Table of all herbs that can be milled by a scribe.
 
-See [LibProcessable:IsMillable(_item[, ignoreMortar]_)](LibProcessable#libprocessableismillableitemignoremortar).
+See [LibProcessable:IsMillable()](LibProcessable#libprocessableismillableitemignoremortar).
 
 ***
 
@@ -107,7 +107,7 @@ See [LibProcessable:IsMillable(_item[, ignoreMortar]_)](LibProcessable#libproces
 
 Table of special items used as part of the Enchanting profession's quest line in the Legion expansion.
 
-See [LibProcessable:IsDisenchantable(_item_)](LibProcessable#libprocessableisdisenchantableitem).
+See [LibProcessable:IsDisenchantable()](LibProcessable#libprocessableisdisenchantableitem).
 
 ***
 
@@ -117,8 +117,8 @@ Table of all items that can be opened with a Rogue's _Pick Lock_ ability, or wit
 
 The value is the required skill to open the item.
 
-See [LibProcessable:IsOpenable(_item_)](LibProcessable#libprocessableisopenableitem) and
-[LibProcessable:IsOpenableProfession(_item_)](LibProcessable#libprocessableisopenableprofessionitem).
+See [LibProcessable:IsOpenable()](LibProcessable#libprocessableisopenableitem) and
+[LibProcessable:IsOpenableProfession()](LibProcessable#libprocessableisopenableprofessionitem).
 
 ***
 
