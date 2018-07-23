@@ -1,0 +1,34 @@
+Here are some ways of including the library in your addon.
+
+### Automatic
+
+Using an automated packager is the preferred method of embedding the library, as it takes out the overhead of maintaining the latest library version with the addon. By either using [CurseForge's](https://authors.curseforge.com/docs/packaging) or [BigWigs'](http://www.wowinterface.com/forums/showthread.php?t=55801), you could use some simple metadata markup for retrieving dependencies.
+
+Simply plop the this in to your `.pkgmeta` file and you're off to the races!
+
+```yaml
+externals:
+  libs/LibProcessable:
+    url: git://github.com/p3lim-wow/LibProcessable
+    tag: latest
+```
+
+See [this article](https://authors.curseforge.com/docs/packaging) for more information (scroll down to "_File Packaging Configuration_").
+
+### Manual
+
+Either by using [gitmodules](https://www.git-scm.com/docs/gitmodules), [subtrees](https://git-scm.com/book/en/v1/Git-Tools-Subtree-Merging) or manually [cloning](https://www.git-scm.com/docs/git-clone) or [downloading the archive](https://blog.github.com/2008-03-03-tarball-downloads/) and extracting, the library can be handled manually if you prefer that.
+
+### TOC
+
+In order for the library to load, it must be loaded from the addon.  
+Here's an example TOC file:
+
+```
+## Interface: 80000
+## Title: MyAddOn
+
+libs\LibProcessable\LibProcessable.lua
+
+...
+```
