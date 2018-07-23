@@ -1,17 +1,18 @@
 ### LibProcessable:IsMillable(_item[, ignoreMortar]_)
 
-Returns `true`/`false` wether the player can open the given item with a class ability.
+Returns `true`/`false` wether the player can mill the given item, and `true`/`false` if using the [Draenic Mortar](http://www.wowhead.com/item=114942).
 
 * `item`: item ID or link
 * `ignoreMortar`: `true`/`false` if the [Draenic Mortar](http://www.wowhead.com/item=114942) should be ignored or not, if the player has one
 
 ***
 
-### LibProcessable:IsProspectable(_item_)
+### LibProcessable:IsProspectable(_item[, ignoreSkillRequirements]_)
 
 Returns `true`/`false` wether the player can prospect the given item.
 
 * `item`: item ID or link
+* `ignoreSkillRequirements`: `true` if the check should ignore any potential skill requirements to prospect
 
 ***
 
@@ -36,7 +37,8 @@ Returns `true`/`false` wether the player can open the given item with a class ab
 
 ### LibProcessable:IsOpenableProfession(_item_)
 
-Returns `true`/`false` wether the player can open the given item with a profession.
+Returns `true`/`false` wether the player can open the given item with a profession, and the `itemID`
+of the item used to open with, if any.
 
 * `item`: item ID or link
 
@@ -91,7 +93,7 @@ Table of all ores that can be prospected by a jewelcrafter.
 
 **NB:** Some items have specific profession skill requirements, thus the item's value is a table.
 
-See [LibProcessable:IsProspectable()](LibProcessable#libprocessableisprospectableitem).
+See [LibProcessable:IsProspectable()](LibProcessable#libprocessableisprospectableitem-ignoreskillrequirements).
 
 ***
 
