@@ -7,12 +7,14 @@ Returns `true`/`false` wether the player can mill the given item, and `true`/`fa
 
 ***
 
-### LibProcessable:IsProspectable(_item[, ignoreSkillRequirements]_)
+### LibProcessable:IsProspectable(_item_)
 
 Returns `true`/`false` wether the player can prospect the given item.
 
+**NB**: Outland and Pandaria ores have actual skill level requirements which this addon does not check for.
+See [issue #14](https://github.com/p3lim-wow/LibProcessable/issues/14) for more information.
+
 * `item`: item ID or link
-* `ignoreSkillRequirements`: `true` if the check should ignore any potential skill requirements to prospect
 
 ***
 
@@ -48,42 +50,23 @@ of the item used to open with, if any.
 
 Returns `true`/`false` wether the player has the given profession.
 
-* `professionID`: a profession's ID (see [LibProcessable.professions](LibProcessable#libprocessableprofessions))
+Here's a table with the profession ID for each profession.
 
-***
+| Profession Name | Profession ID |
+|-----------------|:--------------|
+| Alchemy         | 171           |
+| Blacksmithing   | 164           |
+| Enchanting      | 333           |
+| Engineering     | 202           |
+| Herbalism       | 182           |
+| Inscription     | 773           |
+| Jewelcrafting   | 755           |
+| Leatherworking  | 165           |
+| Mining          | 186           |
+| Skinning        | 393           |
+| Tailoring       | 197           |
 
-### LibProcessable:GetProfessionSkill(_professionID, categoryID_)
-
-Returns the current and maximum skill for a category in a profession, as well the localized category's name.
-
-* `professionID`: a profession's ID (see [LibProcessable.professions](LibProcessable#libprocessableprofessions))
-* `categoryID`: a profession's category ID (see [LibProcessable:GetProfessionCategories()](LibProcessable#libprocessablegetprofessioncategoriesprofessionid-tabletouse))
-
-***
-
-### LibProcessable:GetProfessionName(_professionID_)
-
-Returns the localized name of a profession.
-
-* `professionID`: a profession's ID (see [LibProcessable.professions](LibProcessable#libprocessableprofessions))
-
-***
-
-### LibProcessable:GetProfessionCategories(_professionID[, tableToUse]_)
-
-Returns a table of all categories for a given profession (basically [LibProcessable.professions](LibProcessable#libprocessableprofessions)).
-
-* `professionID`: a profession's ID (see [LibProcessable.professions](LibProcessable#libprocessableprofessions))
-* `tableToUse`: a table to fill the data in instead of creating a new one (optional)
-
-***
-
-### LibProcessable:GetProfessionCategoryIDByExpansion(_professionID, expansionIndex_)
-
-Returns the category ID for the given profession by expansion index.
-
-* `professionID`: a profession's ID (see [LibProcessable.professions](LibProcessable#libprocessableprofessions))
-* `expansionIndex`: an expansion's index, between `1` and `GetNumExpansions()`
+* `professionID`: a profession's ID
 
 ***
 
@@ -93,7 +76,7 @@ Table of all ores that can be prospected by a jewelcrafter.
 
 **NB:** Some items have specific profession skill requirements, thus the item's value is a table.
 
-See [LibProcessable:IsProspectable()](LibProcessable#libprocessableisprospectableitem-ignoreskillrequirements).
+See [LibProcessable:IsProspectable()](LibProcessable#libprocessableisprospectableitem).
 
 ***
 
@@ -121,28 +104,3 @@ The value is the required skill to open the item.
 
 See [LibProcessable:IsOpenable()](LibProcessable#libprocessableisopenableitem) and
 [LibProcessable:IsOpenableProfession()](LibProcessable#libprocessableisopenableprofessionitem).
-
-***
-
-### LibProcessable.professions
-
-Table of raw profession data.
-
-Keyed by the profession ID, it holds all the category IDs, keyed by expansion index.  
-E.g. `[393][3]` holds the category ID for Northrend Skinning.
-
-Here's a table with the profession ID for each profession.
-
-| Profession Name | Profession ID |
-|-----------------|:--------------|
-| Alchemy         | 171           |
-| Blacksmithing   | 164           |
-| Enchanting      | 333           |
-| Engineering     | 202           |
-| Herbalism       | 182           |
-| Inscription     | 773           |
-| Jewelcrafting   | 755           |
-| Leatherworking  | 165           |
-| Mining          | 186           |
-| Skinning        | 393           |
-| Tailoring       | 197           |
