@@ -150,4 +150,4 @@ See [LibProcessable:IsOpenable()](LibProcessable#libprocessableisopenableitem) a
 
 Table of all professionIDs and their respective categories, indexed by expansion ID.
 
-See [LibProcessable:GetProfessionCategories()](LibProcessable#libprocessablegetexpansioncategoriesprofessionid).
+See [LibProcessable:GetProfessionCategories()](LibProcessable#libprocessablegetprofessioncategoriesprofessionid).
