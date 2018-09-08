@@ -1,54 +1,77 @@
 ### LibProcessable:IsMillable(_item[, ignoreMortar]_)
 
-Returns `true`/`false` whether the player can mill the given item, and `true`/`false` if using the [Draenic Mortar](http://www.wowhead.com/item=114942).
+Returns whether the player can mill the given item.
 
+**Arguments:**
 * `item`: item ID or link
-* `ignoreMortar`: `true`/`false` if the [Draenic Mortar](http://www.wowhead.com/item=114942) should be ignored or not, if the player has one
+* `ignoreMortar`: whether the [Draenic Mortar](http://www.wowhead.com/item=114942) should be ignored or not _(boolean, optional)_
+
+**Return values:**
+* `isMillable`: Whether or not the player can mill the given item _(boolean)_
 
 ***
 
 ### LibProcessable:IsProspectable(_item_)
 
-Returns `true`/`false` whether the player can prospect the given item.
+Returns whether the player can prospect the given item.
 
-**NB**: Outland and Pandaria ores have actual skill level requirements which this addon does not check for.
+**Note**: Outland and Pandaria ores have actual skill level requirements which this addon does not check for.  
 See [issue #14](https://github.com/p3lim-wow/LibProcessable/issues/14) for more information.
 
+**Arguments:**
 * `item`: item ID or link
+
+**Return values:**
+* `isProspectable`: Whether or not the player can prospect the given item _(boolean)_
 
 ***
 
 ### LibProcessable:IsDisenchantable(_item_)
 
-Returns `true`/`false` whether the player can disenchant the given item.
+Returns whether the player can disenchant the given item.
 
-**NB**: Many items that are not disenchantable will still return as `true`, as the amount of such
+**Note**: Many items that are not disenchantable will still return as `true`, as the amount of such
 items and the volatility of that list is too much effort to keep up to date and accurate.
 
+**Arguments:**
 * `item`: item ID or link
+
+**Return values:**
+* `isDisenchantable`: Whether or not the player can disenchant the given item _(boolean)_
 
 ***
 
 ### LibProcessable:IsOpenable(_item_)
 
-Returns `true`/`false` whether the player can open the given item with a class ability.
+Returns whether the player can open the given item with a class ability.
 
+**Arguments:**
 * `item`: item ID or link
+
+**Return values:**
+* `isOpenable`: Whether or not the player can open the given item _(boolean)_
 
 ***
 
 ### LibProcessable:IsOpenableProfession(_item_)
 
-Returns `true`/`false` whether the player can open the given item with a profession, and the `itemID`
-of the item used to open with, if any.
+Returns the profession data if the given item can be opened by a profession item that the player
+posesses.
 
+**Arguments:**
 * `item`: item ID or link
+
+**Return values:**
+* `skillRequired`:        The skill required in the profession category _(number)_
+* `professionID`:         The profession ID _(number)_
+* `professionCategoryID`: The profession category ID associated with the unlocking item _(number)_
+* `professionItem`:       The itemID for the unlocking item _(number)_
 
 ***
 
 ### LibProcessable:HasProfession(_professionID_)
 
-Returns `true`/`false` whether the player has the given profession.
+Returns whether the player has the given profession.
 
 Here's a table with the profession ID for each profession.
 
@@ -66,7 +89,23 @@ Here's a table with the profession ID for each profession.
 | Skinning        | 393           |
 | Tailoring       | 197           |
 
-* `professionID`: a profession's ID
+**Arguments:**
+* `professionID`: The profession ID
+
+**Return values:**
+* `hasProfession`: Whether or not the player has the profession _(boolean)_
+
+***
+
+### LibProcessable:GetProfessionCategories(_professionID_)
+
+Returns data of all category IDs for a given (valid) profession, indexed by the expansion level index.
+
+**Arguments:**
+* `professionID`: The profession ID _(number)_
+
+**Return values:**
+* `categories`: Profession categories _(table)_
 
 ***
 
@@ -104,3 +143,11 @@ The value is the required skill to open the item.
 
 See [LibProcessable:IsOpenable()](LibProcessable#libprocessableisopenableitem) and
 [LibProcessable:IsOpenableProfession()](LibProcessable#libprocessableisopenableprofessionitem).
+
+***
+
+### LibProcessable.professionCategories
+
+Table of all professionIDs and their respective categories, indexed by expansion ID.
+
+See [LibProcessable:GetProfessionCategories()](LibProcessable#libprocessablegetexpansioncategoriesprofessionid).
