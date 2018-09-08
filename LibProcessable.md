@@ -123,7 +123,7 @@ See [LibProcessable:IsProspectable()](LibProcessable#libprocessableisprospectabl
 
 Table of all herbs that can be milled by a scribe.
 
-See [LibProcessable:IsMillable()](LibProcessable#libprocessableismillableitemignoremortar).
+See [LibProcessable:IsMillable()](LibProcessable#libprocessableismillableitem-ignoremortar).
 
 ***
 
