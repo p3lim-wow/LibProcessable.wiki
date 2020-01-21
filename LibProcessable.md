@@ -50,6 +50,7 @@ Returns whether the player can open the given item with a class ability.
 
 **Return values:**
 * `isOpenable`: Whether or not the player can open the given item _(boolean)_
+* `spellID`:    SpellID of the spell that can be used to open the given item _(number)_
 
 ***
 
