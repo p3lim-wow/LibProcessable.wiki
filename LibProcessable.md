@@ -15,7 +15,7 @@ Returns whether the player can mill the given item.
 
 Returns whether the player can prospect the given item.
 
-**Note**: Outland and Pandaria ores have actual skill level requirements which this addon does not check for.  
+**Note**: Outland and Pandaria ores have actual skill level requirements which this library does not check for.  
 See [issue #14](https://github.com/p3lim-wow/LibProcessable/issues/14) for more information.
 
 **Arguments:**
@@ -43,7 +43,7 @@ items and the volatility of that list is too much effort to keep up to date and 
 
 ### LibProcessable:IsOpenable(_item_)
 
-Returns whether the player can open the given item with a class ability.
+Returns whether the player can open the given item with a class/racial ability.
 
 **Arguments:**
 * `item`: item ID or link
