@@ -138,7 +138,7 @@ See [LibProcessable:IsMillable()](LibProcessable#libprocessableismillableitem-ig
 
 ### LibProcessable.enchantingItems
 
-Table of special items used as part of the Enchanting profession's quest line in the Legion expansion.
+Table of special items used in Enchanting quests.
 
 See [LibProcessable:IsDisenchantable()](LibProcessable#libprocessableisdisenchantableitem).
 
