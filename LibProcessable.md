@@ -125,6 +125,8 @@ See [LibProcessable:IsProspectable()](LibProcessable#libprocessableisprospectabl
 **Notes**:
 * Some items contains a table instead of a boolean
    * Outland and Pandaria ores have skill level requirements, the tables hold that information
+* This table has different content based on the game version (retail vs classic)
+   * In classic the values represent the required jewelcrafting skill to prospect
 
 ***
 
