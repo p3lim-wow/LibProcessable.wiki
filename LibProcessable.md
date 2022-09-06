@@ -8,6 +8,7 @@ Returns whether the player can mill the given item.
 
 **Return values:**
 * `isMillable`: Whether or not the player can mill the given item _(boolean)_
+* `mortarUsed`: Whether or not a Draenic Mortar can be used
 
 ***
 
@@ -65,14 +66,11 @@ posesses.
 * `item`: item ID or link
 
 **Return values:**
-* `skillRequired`:        The skill required in the profession category _(number)_
+* `isOpenable`:           Whether or not the player can open the given item _(boolean)_
+* `requiredRank`:         The skill level required in the profession _(number)_
 * `professionID`:         The profession ID _(number)_
-* `professionCategoryID`: The profession category ID associated with the unlocking item _(number)_
+* `expansionID`:          The associated expansion with the profession _(number/nil)_
 * `professionItem`:       The itemID for the unlocking item _(number)_
-
-**Notes:**
-* The method will return `nil` instead of a category ID for Classic clients, as there are no profession categories there
-* This does not check if the player has the required skills to use the profession items
 
 ***
 
@@ -116,52 +114,12 @@ Returns data of all category IDs for a given (valid) profession, indexed by the 
 
 ***
 
-### LibProcessable.ores
+### LibProcessable:GetProfessionSkillLines(_professionID_)
 
-Table of all ores that can be prospected by a jewelcrafter.
+Returns data of all skill lines for a given (valid) profession, indexed by the expansion level index.
 
-See [LibProcessable:IsProspectable()](LibProcessable#libprocessableisprospectableitem).
+**Arguments:**
+* `professionID`: The profession ID _(number)_
 
-**Notes**:
-* Some items contains a table instead of a boolean
-   * Outland and Pandaria ores have skill level requirements, the tables hold that information
-* This table has different content based on the game version (retail vs classic)
-   * In classic the values represent the required jewelcrafting skill to prospect
-
-***
-
-### LibProcessable.herbs
-
-Table of all herbs that can be milled by a scribe.
-
-See [LibProcessable:IsMillable()](LibProcessable#libprocessableismillableitem-ignoremortar).
-
-***
-
-### LibProcessable.enchantingItems
-
-Table of special items used in Enchanting quests.
-
-See [LibProcessable:IsDisenchantable()](LibProcessable#libprocessableisdisenchantableitem).
-
-***
-
-### LibProcessable.containers
-
-Table of all items that can be opened with a Rogue's _Pick Lock_ ability, or with profession keys.
-
-The value is the required skill to open the item.
-
-See [LibProcessable:IsOpenable()](LibProcessable#libprocessableisopenableitem) and
-[LibProcessable:IsOpenableProfession()](LibProcessable#libprocessableisopenableprofessionitem).
-
-**Notes**:
-* This table has different content based on the game version (retail vs classic).
-
-***
-
-### LibProcessable.professionCategories
-
-Table of all professionIDs and their respective categories, indexed by expansion ID.
-
-See [LibProcessable:GetProfessionCategories()](LibProcessable#libprocessablegetprofessioncategoriesprofessionid).
+**Return values:**
+* `skillLines`: Profession skill lines _(table)_
