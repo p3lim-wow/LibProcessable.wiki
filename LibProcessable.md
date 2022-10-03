@@ -38,10 +38,6 @@ Returns whether the player can disenchant the given item.
 **Return values:**
 * `isDisenchantable`: Whether or not the player can disenchant the given item _(boolean)_
 
-**Notes**:
-* Many items that are not disenchantable will still return as `true`
-   * These items are hard to keep track of since they're not flagged in any known database, and thus hard to keep track of
-
 ***
 
 ### LibProcessable:IsOpenable(_item_)
