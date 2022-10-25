@@ -8,7 +8,12 @@ Returns whether the player can mill the given item.
 
 **Return values:**
 * `isMillable`: Whether or not the player can mill the given item _(boolean)_
-* `mortarUsed`: Whether or not a Draenic Mortar can be used
+* `millingSpellID`: ItemID of the Draenic Mortar if used, otherwise spellID to use to mill the given item _(number|nil)_
+* `useDraenicMortar`: Whether or not a Draenic Mortar could be used
+
+**Notes**:
+* since Dragonflight it's required to use the tradeskill API to mill, e.g:
+    `C_TradeSkillUI.CraftRecipe(prospectingSkillID, numCasts, {})`
 
 ***
 
@@ -21,10 +26,11 @@ Returns whether the player can prospect the given item.
 
 **Return values:**
 * `isProspectable`: Whether or not the player can prospect the given item _(boolean)_
+* `prospectingSpellID`: SpellID that needs to be used to prospect the given item _(number|nil)_
 
 **Notes**:
-* This does not check if the player has the required skills to use the profession items
-   * Only Outland and Pandaria ores have skill level requirements
+* since Dragonflight it's required to use the tradeskill API to prospect, e.g:
+    `C_TradeSkillUI.CraftRecipe(prospectingSkillID, numCasts, {})`
 
 ***
 
