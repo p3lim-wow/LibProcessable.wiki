@@ -8,8 +8,11 @@ Simply plop the this in to your `.pkgmeta` file and you're off to the races!
 
 ```yaml
 externals:
+  libs/LibStub: # required dependency
+    url: https://repos.curseforge.com/wow/libstub/trunk
+    tag: 1.0
   libs/LibProcessable:
-    url: git://github.com/p3lim-wow/LibProcessable
+    url: https://github.com/p3lim-wow/LibProcessable
     tag: latest
 ```
 
