@@ -2,7 +2,7 @@ Here are some ways of including the library in your addon.
 
 ### Automatic
 
-Using an automated packager is the preferred method of embedding the library, as it takes out the overhead of maintaining the latest library version with the addon. By either using [CurseForge's](https://authors.curseforge.com/docs/packaging) or [BigWigs'](http://www.wowinterface.com/forums/showthread.php?t=55801), you could use some simple metadata markup for retrieving dependencies.
+Using an automated packager is the preferred method of embedding the library, as it takes out the overhead of maintaining the latest library version with the addon. By either using [CurseForge's](https://support.curseforge.com/en/support/solutions/articles/9000197281-automatic-packaging) or [BigWigs'](https://github.com/BigWigsMods/packager), you could use some simple metadata markup for retrieving dependencies.
 
 Simply plop the this in to your `.pkgmeta` file and you're off to the races!
 
@@ -13,7 +13,7 @@ externals:
     tag: latest
 ```
 
-See [this article](https://authors.curseforge.com/docs/packaging) for more information (scroll down to "_File Packaging Configuration_").
+See [this article](https://support.curseforge.com/en/support/solutions/articles/9000197281-automatic-packaging#File-Packaging-Configuration) for more information.
 
 ### Manual
 
