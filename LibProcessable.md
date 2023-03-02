@@ -13,7 +13,7 @@ Returns whether the player can mill the given item.
 
 **Notes**:
 * since Dragonflight it's required to use the tradeskill API to mill, e.g:
-    `C_TradeSkillUI.CraftRecipe(prospectingSkillID, numCasts, {})`
+    `C_TradeSkillUI.CraftSalvage(millingSpellID, numCasts, ItemLocation)`
 
 ***
 
@@ -30,7 +30,7 @@ Returns whether the player can prospect the given item.
 
 **Notes**:
 * since Dragonflight it's required to use the tradeskill API to prospect, e.g:
-    `C_TradeSkillUI.CraftRecipe(prospectingSkillID, numCasts, {})`
+    `C_TradeSkillUI.CraftSalvage(prospectingSpellID, numCasts, ItemLocation)`
 
 ***
 
@@ -47,6 +47,23 @@ Returns whether the player can disenchant the given item.
 **Notes**:
 * Many items that are not disenchantable will still return as `true`
    * These items are hard to keep track of since they're not flagged in any known database, and thus hard to keep track of
+
+***
+
+### LibProcessable:IsScrappable(_item_)
+
+Returns whether the player can scrap the given item.
+
+**Arguments:**
+* `item`: item ID or link
+
+**Return values:**
+* `isScrappable`: Whether or not the player can scrap the given item _(boolean)_
+* `scrappingSpellID`: SpellID that needs to be used to scrap the given item _(number|nil)_
+
+**Notes**:
+* it's required to use the tradeskill API to scrap items, e.g:
+    `C_TradeSkillUI.CraftSalvage(scrappingSpellID, numCasts, ItemLocation)`
 
 ***
 
